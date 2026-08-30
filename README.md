@@ -26,9 +26,6 @@ I enjoy solving backend engineering problems involving reliability, data process
 **AI Interview Platform**
 *Full-stack interview platform with layered architecture, secure authentication, PostgreSQL, Redis, CI and automated testing.*
 
-**Event Reconciliation Service**
-*Asynchronous reconciliation system with idempotent processing, retries, discrepancy detection and observability.*
-
 **URL Shortener + Analytics**
 *High-throughput URL service with Redis caching, rate limiting and event analytics.*
 
