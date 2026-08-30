@@ -9,11 +9,17 @@ I enjoy solving backend engineering problems involving reliability, data process
 ### 🛠 Tech
 
 **Languages:** Java • Python • JavaScript • SQL • Scala
+
 **Backend:** Spring • Flask • FastAPI • REST APIs
+
 **Frontend:** React
+
 **Data:** PostgreSQL • SQL Server • Neo4j • Redis
+
 **Infrastructure:** Docker • Linux • GitHub Actions • CI/CD
+
 **Data Engineering:** Spark • Hadoop • Airflow
+
 
 ### 🔨 What I'm Building
 
