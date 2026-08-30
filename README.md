@@ -23,9 +23,17 @@ I enjoy solving backend engineering problems involving reliability, data process
 
 ### 🔨 What I'm Building
 
-* **Event Reconciliation Service** — fault-tolerant reconciliation API with asynchronous processing, retries, caching, and discrepancy detection.
-* **File Monitoring Platform** — full-stack platform for tracking incoming data feeds, failures, delays, and operational health.
-* **Distributed Job Platform** — queue-based worker architecture demonstrating retries, idempotency, rate limiting, and failure recovery.
+**AI Interview Platform**
+*Full-stack interview platform with layered architecture, secure authentication, PostgreSQL, Redis, CI and automated testing.*
+
+**Event Reconciliation Service**
+*Asynchronous reconciliation system with idempotent processing, retries, discrepancy detection and observability.*
+
+**URL Shortener + Analytics**
+*High-throughput URL service with Redis caching, rate limiting and event analytics.*
+
+**Engineering Notes**
+*Notes on distributed systems, Java, architecture and system design.*
 
 ### 💡 Engineering Interests
 
